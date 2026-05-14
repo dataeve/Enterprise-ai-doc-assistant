@@ -1,6 +1,6 @@
 # Enterprise AI Documentation Assistant
 
-An AI-powered assistant that helps technical writers, engineers, and product teams search, generate, and maintain enterprise documentation—with first-class support for **DITA XML**, **PeopleSoft HCM/CRM** docs, telecom content, and structured authoring workflows.
+An AI-powered assistant that helps technical writers, engineers, and product teams search, generate, and maintain enterprise documentation—with first-class support for **DITA XML**, **HCM/CRM** docs, telecom content, and structured authoring workflows.
 
 Built to work with **Cursor**, **Windsurf**, and **GitHub Copilot** as IDE-level assistants, and with an optional backend API for team-wide or CI pipeline use.
 
