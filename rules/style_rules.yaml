@@ -1,0 +1,75 @@
+# Style rules for AI-generated enterprise documentation
+# Used by: system prompt, Cursor/Windsurf project rules, CI lint scripts
+# Last reviewed: 2026-05-14
+
+voice_and_tense:
+  voice: active
+  tense: present
+  examples:
+    correct: "The system sends a confirmation email."
+    incorrect: "A confirmation email is sent by the system."
+
+sentence_structure:
+  max_sentence_words: 25
+  prefer_short_sentences: true
+  avoid:
+    - passive constructions where possible
+    - nominalizations (e.g. "perform a calculation" → "calculate")
+    - hedging phrases (e.g. "it should be noted that", "please note")
+
+titles:
+  concept: "Noun phrase describing the idea (e.g. 'Absence management overview')"
+  task: "Verb + object describing the user goal (e.g. 'Configure an absence type')"
+  reference: "Noun phrase for the reference item (e.g. 'Absence type parameters')"
+  troubleshooting: "Problem statement (e.g. 'Absence balance does not update after approval')"
+
+notes:
+  use_sparingly: true
+  avoid_block_elements_inside_notes: true
+  valid_types: [note, tip, important, warning, caution]
+
+lists:
+  use_when: "Three or more parallel items that benefit from visual separation"
+  avoid_block_elements_in_list_items: true
+
+prohibited_phrases:
+  - "please"
+  - "simply"
+  - "just"
+  - "easy"
+  - "straightforward"
+  - "obviously"
+  - "as mentioned above"
+  - "as mentioned below"
+  - "refer to the above"
+  - "click on"   # use "select" or "click"
+  - "hit"        # use "press" for keys, "select" for UI
+
+preferred_ui_verbs:
+  button_or_link: "select"
+  key: "press"
+  field: "enter"
+  checkbox: "select / clear"
+  menu: "navigate to"
+  icon: "select"
+
+numbers:
+  spell_out_below: 10
+  use_numerals_for: "measurements, UI values, version numbers, steps"
+
+abbreviations:
+  define_on_first_use: true
+  common_approved:
+    - HCM: Human Capital Management
+    - CRM: Customer Relationship Management
+    - DITA: Darwin Information Typing Architecture
+    - API: Application Programming Interface
+    - UI: User Interface
+
+punctuation:
+  oxford_comma: true
+  serial_comma: true
+
+capitalization:
+  ui_elements: title_case  # e.g. "Absence Types" when referring to a page
+  general_terms: sentence_case

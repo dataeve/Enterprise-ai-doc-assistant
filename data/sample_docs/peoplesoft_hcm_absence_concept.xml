@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<!--
+  SYNTHETIC EXAMPLE — Not real product documentation.
+  Used for testing AI search and generation pipelines only.
+-->
+<concept id="absence_management_overview">
+  <title>Absence management overview</title>
+  <shortdesc>Absence management in the HCM suite enables organizations to define,
+  track, and report employee leave across multiple absence types and accrual
+  rules.</shortdesc>
+  <conbody>
+    <p>Absence management provides a centralized framework for configuring leave
+    policies and recording employee absences. Administrators define absence types,
+    accrual rules, and eligibility criteria. Employees submit absence requests
+    through self-service, and managers approve or deny requests based on
+    configured workflows.</p>
+    <section>
+      <title>Key components</title>
+      <dl>
+        <dlentry>
+          <dt>Absence type</dt>
+          <dd>A category of leave, such as annual leave, sick leave, or
+          parental leave. Each absence type has its own accrual rules and
+          eligibility criteria.</dd>
+        </dlentry>
+        <dlentry>
+          <dt>Accrual rule</dt>
+          <dd>A formula that determines how leave balance accumulates over time.
+          Rules can be based on service length, employment type, or
+          other attributes.</dd>
+        </dlentry>
+        <dlentry>
+          <dt>Absence request</dt>
+          <dd>An employee-initiated record of planned or unplanned leave,
+          subject to manager approval.</dd>
+        </dlentry>
+        <dlentry>
+          <dt>Balance forecast</dt>
+          <dd>A calculated projection of an employee's leave balance at a
+          future date, based on accrual rules and approved requests.</dd>
+        </dlentry>
+      </dl>
+    </section>
+    <section>
+      <title>Integration points</title>
+      <p>Absence management integrates with payroll processing to apply leave
+      deductions, with time and labor for accurate reporting, and with the
+      self-service portal for employee and manager access.</p>
+    </section>
+  </conbody>
+</concept>

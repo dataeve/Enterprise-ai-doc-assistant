@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Enterprise AI Documentation Assistant</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <h1>Enterprise AI Documentation Assistant</h1>
+      <p class="tagline">Search, ask, and generate structured documentation with AI</p>
+    </div>
+  </header>
+
+  <main>
+    <!-- Tab navigation -->
+    <nav class="tabs" role="tablist">
+      <button class="tab active" data-tab="search" role="tab" aria-selected="true">Search docs</button>
+      <button class="tab" data-tab="generate" role="tab" aria-selected="false">Generate content</button>
+    </nav>
+
+    <!-- Search panel -->
+    <section id="tab-search" class="panel active" role="tabpanel">
+      <h2>Search documentation</h2>
+      <form id="search-form" class="input-group">
+        <label for="search-query">Your question</label>
+        <textarea id="search-query" rows="3"
+          placeholder="e.g. How do I configure absence types in PeopleSoft HCM?"></textarea>
+        <button type="submit">Search</button>
+      </form>
+      <div id="search-results" class="results" aria-live="polite"></div>
+    </section>
+
+    <!-- Generate panel -->
+    <section id="tab-generate" class="panel" role="tabpanel">
+      <h2>Generate DITA content</h2>
+      <form id="generate-form" class="input-group">
+        <label for="source-text">Source text (notes, Jira description, meeting extract)</label>
+        <textarea id="source-text" rows="6"
+          placeholder="Paste your raw notes or Jira ticket text here..."></textarea>
+
+        <label for="output-type">Output type</label>
+        <select id="output-type">
+          <option value="dita_concept">DITA concept topic</option>
+          <option value="dita_task">DITA task topic</option>
+          <option value="dita_reference">DITA reference topic</option>
+          <option value="dita_troubleshooting">DITA troubleshooting topic</option>
+          <option value="release_notes">Release note bullets</option>
+          <option value="summary">Plain-language summary</option>
+        </select>
+
+        <label for="product">Product (optional)</label>
+        <input type="text" id="product" placeholder="e.g. PeopleSoft HCM 9.2" />
+
+        <button type="submit">Generate</button>
+      </form>
+
+      <div id="generate-output" class="results" aria-live="polite"></div>
+
+      <p class="disclaimer">
+        ⚠ All AI-generated content is a <strong>draft only</strong>.
+        Review and edit before publishing or committing to a documentation repository.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>
+      Powered by OpenAI / Azure OpenAI &nbsp;|&nbsp;
+      Built with Cursor, Windsurf, and GitHub Copilot &nbsp;|&nbsp;
+      API at <a href="http://localhost:8000/docs" target="_blank">/docs</a>
+    </p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

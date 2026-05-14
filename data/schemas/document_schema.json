@@ -1,0 +1,48 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "DocumentChunk",
+  "description": "Metadata schema for an indexed documentation chunk.",
+  "type": "object",
+  "required": ["chunk_id", "source", "product", "version", "topic_type", "text"],
+  "properties": {
+    "chunk_id": {
+      "type": "string",
+      "description": "Unique identifier for this chunk (source path + chunk index)."
+    },
+    "source": {
+      "type": "string",
+      "description": "Relative path to the source file within the approved corpus."
+    },
+    "product": {
+      "type": "string",
+      "description": "Product name (e.g. PeopleSoft HCM, Nokia CBAM)."
+    },
+    "version": {
+      "type": "string",
+      "description": "Product or document version (e.g. 9.2, 24R1)."
+    },
+    "topic_type": {
+      "type": "string",
+      "enum": ["concept", "task", "reference", "troubleshooting", "release_notes", "other"],
+      "description": "DITA topic type or content category."
+    },
+    "title": {
+      "type": "string",
+      "description": "Topic or section title."
+    },
+    "text": {
+      "type": "string",
+      "description": "Plain-text content of the chunk (stripped of XML tags)."
+    },
+    "last_updated": {
+      "type": "string",
+      "format": "date",
+      "description": "ISO 8601 date the source document was last updated."
+    },
+    "audience": {
+      "type": "string",
+      "description": "Intended audience (e.g. administrator, end user, developer)."
+    }
+  },
+  "additionalProperties": false
+}

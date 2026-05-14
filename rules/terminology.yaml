@@ -1,0 +1,43 @@
+# Approved product terminology
+# Use these exact forms in all AI-generated and human-authored content.
+# Last reviewed: 2026-05-14
+
+# Format: preferred_term: [avoid these alternatives]
+
+products:
+  "PeopleSoft HCM": ["Peoplesoft HCM", "PS HCM", "PSHCM", "peoplesoft"]
+  "PeopleSoft CRM": ["Peoplesoft CRM", "PS CRM"]
+  "oXygen XML Editor": ["Oxygen", "oxygen XML", "OxygenXML"]
+  "GitHub Copilot": ["Github copilot", "GH Copilot", "copilot"]
+  "Microsoft 365 Copilot": ["M365 copilot", "Office 365 Copilot"]
+
+ui_elements:
+  "select": ["click on", "click", "hit", "tap on"]
+  "press": ["hit", "click"] # for keyboard keys only
+  "enter": ["type in", "fill in", "input"] # for form fields
+  "navigate to": ["go to", "open", "access"] # for menu paths
+
+dita_elements:
+  concept: ["conceptual topic", "overview topic"]
+  task: ["procedure", "how-to", "step topic"]
+  reference: ["ref topic", "lookup topic"]
+  troubleshooting: ["troubleshoot topic", "error topic"]
+  shortdesc: ["short description", "summary", "abstract"]
+
+general:
+  "administrator": ["admin", "sys admin", "sysadmin"] # spell out in body text
+  "parameter": ["param", "attribute"] # use "parameter" in UI context
+  "system": ["app", "application"] # prefer "system" for backend references
+  "user interface": ["UI"] # spell out on first use per topic
+
+banned_terms:
+  # Marketing or vague language not appropriate for technical docs
+  - "best-in-class"
+  - "world-class"
+  - "cutting-edge"
+  - "seamlessly"
+  - "robust"
+  - "leverage" # use "use"
+  - "utilize"  # use "use"
+  - "synergy"
+  - "empower"

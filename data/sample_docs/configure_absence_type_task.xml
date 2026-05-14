@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<!--
+  SYNTHETIC EXAMPLE — Not real product documentation.
+  Used for testing AI search and generation pipelines only.
+-->
+<task id="configure_absence_type">
+  <title>Configure an absence type</title>
+  <shortdesc>Add a new absence type and set its accrual rules, eligibility
+  criteria, and approval workflow.</shortdesc>
+  <taskbody>
+    <prereq>
+      <p>You must have the HCM Administrator role to complete this task.</p>
+    </prereq>
+    <context>
+      <p>Absence types define the categories of leave available to employees.
+      Each type requires an accrual rule and at least one eligibility group
+      before employees can submit requests against it.</p>
+    </context>
+    <steps>
+      <step>
+        <cmd>Navigate to <menucascade>
+          <uicontrol>Set Up HCM</uicontrol>
+          <uicontrol>Product Related</uicontrol>
+          <uicontrol>Absence Management</uicontrol>
+          <uicontrol>Absence Types</uicontrol>
+        </menucascade>.</cmd>
+      </step>
+      <step>
+        <cmd>Select <uicontrol>Add a New Value</uicontrol>.</cmd>
+      </step>
+      <step>
+        <cmd>In the <uicontrol>Absence Type</uicontrol> field, enter a unique
+        code for the absence type (for example, <userinput>ANNLV</userinput>).</cmd>
+      </step>
+      <step>
+        <cmd>Enter a description in the <uicontrol>Description</uicontrol>
+        field.</cmd>
+      </step>
+      <step>
+        <cmd>Select an accrual rule from the <uicontrol>Accrual Rule</uicontrol>
+        lookup.</cmd>
+        <info>
+          <p>If no suitable accrual rule exists, create one first under
+          <menucascade>
+            <uicontrol>Absence Management</uicontrol>
+            <uicontrol>Accrual Rules</uicontrol>
+          </menucascade>.</p>
+        </info>
+      </step>
+      <step>
+        <cmd>Assign one or more eligibility groups to control which employees
+        can use this absence type.</cmd>
+      </step>
+      <step>
+        <cmd>Select <uicontrol>Save</uicontrol>.</cmd>
+        <stepresult>
+          <p>The new absence type is active and available for employee
+          self-service requests.</p>
+        </stepresult>
+      </step>
+    </steps>
+    <result>
+      <p>Employees in the assigned eligibility groups can now submit absence
+      requests for this type.</p>
+    </result>
+  </taskbody>
+</task>
